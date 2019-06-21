@@ -2,9 +2,9 @@
 
 Package for client programming with OGC(TM) web services.
 
-* [Documentation](http://owslib.sourceforge.net/)
+* [Documentation](https://geopython.github.io/OWSLib)
 * Mailing Lists
- * http://lists.osgeo.org/mailman/listinfo/owslib-users
- * http://lists.osgeo.org/mailman/listinfo/owslib-devel
-* [Ohloh.net Project Page](https://www.ohloh.net/p/OWSLib)
+ * https://lists.osgeo.org/mailman/listinfo/owslib-users
+ * https://lists.osgeo.org/mailman/listinfo/owslib-devel
+* [OpenHub Project Page](https://www.openhub.net/p/OWSLib)
 
